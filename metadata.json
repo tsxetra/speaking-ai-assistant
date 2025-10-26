@@ -1,0 +1,7 @@
+{
+  "name": "AI Orb Assistant",
+  "description": "A voice-controlled AI assistant represented by an animated, responsive orb. Speak to it and hear its natural voice in response.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
